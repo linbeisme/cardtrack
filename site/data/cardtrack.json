@@ -1,7 +1,7 @@
 {
   "schemaVersion": 5,
   "compatibilityVersion": 2,
-  "generatedAt": "2026-10-13T18:56:55.349Z",
+  "generatedAt": "2026-10-13T18:58:51.865Z",
   "dataStatus": "partial",
   "updatedBy": "cardtrack-admin-publisher",
   "cards": [
@@ -5712,87 +5712,6 @@
   ],
   "transferBonuses": [
     {
-      "transferBonusId": "amex-membership-rewards-british-airways-club-30-september-2026",
-      "sourceProgramId": "american-express-membership-rewards",
-      "destinationProgramId": "british-airways-club",
-      "destinationProgramName": "British Airways Club",
-      "bonusPercent": 30,
-      "standardRatio": "1:1",
-      "effectiveRatio": "1:1.3",
-      "publicOrTargeted": "public",
-      "startDate": "2026-08-03",
-      "endDate": "2026-09-27",
-      "enrollmentRequired": false,
-      "note": "American Express Membership Rewards is offering a 30% transfer bonus to British Airways Club through September 27, 2026.",
-      "lastVerifiedAt": "2026-09-22T19:00:00Z",
-      "sources": [
-        {
-          "name": "Frequent Miler Amex to Avios transfer bonus",
-          "url": "https://frequentmiler.com/30-percent-transfer-bonus-american-express-membership-rewards-avios-british-airways-iberia-aer-lingus/",
-          "sourceType": "aggregator"
-        },
-        {
-          "name": "American Express Membership Rewards transfer partners",
-          "url": "https://global.americanexpress.com/rewards/transfer",
-          "sourceType": "issuer"
-        }
-      ]
-    },
-    {
-      "transferBonusId": "amex-membership-rewards-iberia-club-30-september-2026",
-      "sourceProgramId": "american-express-membership-rewards",
-      "destinationProgramId": "iberia-club",
-      "destinationProgramName": "Iberia Club",
-      "bonusPercent": 30,
-      "standardRatio": "1:1",
-      "effectiveRatio": "1:1.3",
-      "publicOrTargeted": "public",
-      "startDate": "2026-08-03",
-      "endDate": "2026-09-27",
-      "enrollmentRequired": false,
-      "note": "American Express Membership Rewards is offering a 30% transfer bonus to Iberia Club through September 27, 2026.",
-      "lastVerifiedAt": "2026-09-22T19:00:00Z",
-      "sources": [
-        {
-          "name": "Frequent Miler Amex to Avios transfer bonus",
-          "url": "https://frequentmiler.com/30-percent-transfer-bonus-american-express-membership-rewards-avios-british-airways-iberia-aer-lingus/",
-          "sourceType": "aggregator"
-        },
-        {
-          "name": "American Express Membership Rewards transfer partners",
-          "url": "https://global.americanexpress.com/rewards/transfer",
-          "sourceType": "issuer"
-        }
-      ]
-    },
-    {
-      "transferBonusId": "amex-membership-rewards-aer-lingus-aerclub-30-september-2026",
-      "sourceProgramId": "american-express-membership-rewards",
-      "destinationProgramId": "aer-lingus-aerclub",
-      "destinationProgramName": "Aer Lingus AerClub",
-      "bonusPercent": 30,
-      "standardRatio": "1:1",
-      "effectiveRatio": "1:1.3",
-      "publicOrTargeted": "public",
-      "startDate": "2026-08-03",
-      "endDate": "2026-09-27",
-      "enrollmentRequired": false,
-      "note": "American Express Membership Rewards is offering a 30% transfer bonus to Aer Lingus AerClub through September 27, 2026.",
-      "lastVerifiedAt": "2026-09-22T19:00:00Z",
-      "sources": [
-        {
-          "name": "Frequent Miler Amex to Avios transfer bonus",
-          "url": "https://frequentmiler.com/30-percent-transfer-bonus-american-express-membership-rewards-avios-british-airways-iberia-aer-lingus/",
-          "sourceType": "aggregator"
-        },
-        {
-          "name": "American Express Membership Rewards transfer partners",
-          "url": "https://global.americanexpress.com/rewards/transfer",
-          "sourceType": "issuer"
-        }
-      ]
-    },
-    {
       "transferBonusId": "amex-membership-rewards-hilton-honors-30-october-2026",
       "sourceProgramId": "american-express-membership-rewards",
       "destinationProgramId": "hilton-honors",
@@ -5805,96 +5724,177 @@
       "endDate": "2026-10-14",
       "enrollmentRequired": false,
       "note": "American Express Membership Rewards is offering a 30% transfer bonus to Hilton Honors through October 14, 2026. The standard 1:2 ratio becomes 1:2.6 during the promotion.",
-      "lastVerifiedAt": "2026-09-22T19:00:00Z",
+      "lastVerifiedAt": "2026-10-13T19:00:00Z",
       "sources": [
         {
-          "name": "Frequent Miler Amex to Hilton Honors transfer bonus",
-          "url": "https://frequentmiler.com/amex-membership-rewards-hilton-honors-30-percent-transfer-bonus/",
+          "name": "Frequent Miler Current Point Transfer Bonuses",
+          "url": "https://frequentmiler.com/current-point-transfer-bonuses/",
           "sourceType": "aggregator"
         },
         {
-          "name": "American Express Membership Rewards transfer partners",
+          "name": "American Express Membership Rewards Transfer Partners",
           "url": "https://global.americanexpress.com/rewards/transfer",
           "sourceType": "issuer"
         }
       ]
     },
     {
-      "transferBonusId": "chase-sapphire-preferred-air-canada-aeroplan-20-september-2026",
+      "transferBonusId": "chase-sapphire-preferred-marriott-bonvoy-70-october-2026",
       "sourceProgramId": "chase-ultimate-rewards-sapphire-preferred",
-      "destinationProgramId": "air-canada-aeroplan",
-      "destinationProgramName": "Air Canada Aeroplan",
-      "bonusPercent": 20,
+      "destinationProgramId": "marriott-bonvoy",
+      "destinationProgramName": "Marriott Bonvoy",
+      "bonusPercent": 70,
       "standardRatio": "1:1",
-      "effectiveRatio": "1:1.2",
+      "effectiveRatio": "1:1.7",
       "publicOrTargeted": "public",
-      "startDate": "2026-08-12",
-      "endDate": "2026-09-30",
+      "startDate": "2026-09-15",
+      "endDate": "2026-10-15",
       "enrollmentRequired": false,
-      "note": "Chase Ultimate Rewards is offering a 20% transfer bonus to Air Canada Aeroplan through September 30, 2026 at 11:59 p.m. Eastern Time. A separate Aeroplan credit-card benefit may provide an additional bonus to qualifying cardholders and is not included in the effective ratio shown here.",
-      "lastVerifiedAt": "2026-09-22T19:00:00Z",
+      "note": "Chase Ultimate Rewards is offering a 70% transfer bonus to Marriott Bonvoy through October 15, 2026. The standard 1:1 ratio becomes 1:1.7 during the promotion.",
+      "lastVerifiedAt": "2026-10-13T19:00:00Z",
       "sources": [
         {
-          "name": "Frequent Miler Chase to Air Canada Aeroplan transfer bonus",
-          "url": "https://frequentmiler.com/get-20-bonus-when-transferring-chase-ultimate-rewards-to-air-canada-aeroplan-stack-with-10-cardholder-bonus/",
+          "name": "Frequent Miler Current Point Transfer Bonuses",
+          "url": "https://frequentmiler.com/current-point-transfer-bonuses/",
           "sourceType": "aggregator"
         },
         {
-          "name": "Chase Ultimate Rewards transfer instructions and partners",
+          "name": "Chase Ultimate Rewards Transfer Instructions and Partners",
           "url": "https://www.chase.com/personal/credit-cards/education/basics/how-to-transfer-chase-ultimate-rewards-points",
           "sourceType": "issuer"
         }
       ]
     },
     {
-      "transferBonusId": "chase-sapphire-reserve-air-canada-aeroplan-20-september-2026",
+      "transferBonusId": "chase-sapphire-reserve-marriott-bonvoy-70-october-2026",
       "sourceProgramId": "chase-ultimate-rewards-sapphire-reserve",
-      "destinationProgramId": "air-canada-aeroplan",
-      "destinationProgramName": "Air Canada Aeroplan",
-      "bonusPercent": 20,
+      "destinationProgramId": "marriott-bonvoy",
+      "destinationProgramName": "Marriott Bonvoy",
+      "bonusPercent": 70,
       "standardRatio": "1:1",
-      "effectiveRatio": "1:1.2",
+      "effectiveRatio": "1:1.7",
       "publicOrTargeted": "public",
-      "startDate": "2026-08-12",
-      "endDate": "2026-09-30",
+      "startDate": "2026-09-15",
+      "endDate": "2026-10-15",
       "enrollmentRequired": false,
-      "note": "Chase Ultimate Rewards is offering a 20% transfer bonus to Air Canada Aeroplan through September 30, 2026 at 11:59 p.m. Eastern Time. A separate Aeroplan credit-card benefit may provide an additional bonus to qualifying cardholders and is not included in the effective ratio shown here.",
-      "lastVerifiedAt": "2026-09-22T19:00:00Z",
+      "note": "Chase Ultimate Rewards is offering a 70% transfer bonus to Marriott Bonvoy through October 15, 2026. The standard 1:1 ratio becomes 1:1.7 during the promotion.",
+      "lastVerifiedAt": "2026-10-13T19:00:00Z",
       "sources": [
         {
-          "name": "Frequent Miler Chase to Air Canada Aeroplan transfer bonus",
-          "url": "https://frequentmiler.com/get-20-bonus-when-transferring-chase-ultimate-rewards-to-air-canada-aeroplan-stack-with-10-cardholder-bonus/",
+          "name": "Frequent Miler Current Point Transfer Bonuses",
+          "url": "https://frequentmiler.com/current-point-transfer-bonuses/",
           "sourceType": "aggregator"
         },
         {
-          "name": "Chase Ultimate Rewards transfer instructions and partners",
+          "name": "Chase Ultimate Rewards Transfer Instructions and Partners",
           "url": "https://www.chase.com/personal/credit-cards/education/basics/how-to-transfer-chase-ultimate-rewards-points",
           "sourceType": "issuer"
         }
       ]
     },
     {
-      "transferBonusId": "capital-one-miles-japan-airlines-mileage-bank-30-september-2026",
-      "sourceProgramId": "capital-one-miles",
-      "destinationProgramId": "japan-airlines-mileage-bank",
-      "destinationProgramName": "Japan Airlines Mileage Bank",
-      "bonusPercent": 30,
-      "standardRatio": "2:1.5",
-      "effectiveRatio": "2:1.95",
+      "transferBonusId": "citi-thankyou-avianca-lifemiles-25-october-2026",
+      "sourceProgramId": "citi-thankyou-points",
+      "destinationProgramId": "avianca-lifemiles",
+      "destinationProgramName": "Avianca LifeMiles",
+      "bonusPercent": 25,
+      "standardRatio": "1:1",
+      "effectiveRatio": "1:1.25",
       "publicOrTargeted": "public",
-      "startDate": "2026-09-01",
-      "endDate": "2026-09-30",
+      "startDate": "2026-09-20",
+      "endDate": "2026-10-24",
       "enrollmentRequired": false,
-      "note": "Capital One Miles is offering a 30% transfer bonus to Japan Airlines Mileage Bank through September 30, 2026 at 11:59 p.m. Eastern Time. The standard 1,000:750 ratio becomes 1,000:975 during the promotion.",
-      "lastVerifiedAt": "2026-09-22T19:00:00Z",
+      "note": "Citi ThankYou Rewards is offering a 25% transfer bonus to Avianca LifeMiles through October 24, 2026. The standard 1:1 ratio becomes 1:1.25 during the promotion.",
+      "lastVerifiedAt": "2026-10-13T19:00:00Z",
       "sources": [
         {
-          "name": "Frequent Miler Capital One to Japan Airlines transfer bonus",
-          "url": "https://frequentmiler.com/capital-one-miles-jal-japan-airlines-30-percent-transfer-bonus/",
+          "name": "Frequent Miler Current Point Transfer Bonuses",
+          "url": "https://frequentmiler.com/current-point-transfer-bonuses/",
           "sourceType": "aggregator"
         },
         {
-          "name": "Capital One miles transfer partners",
+          "name": "Doctor of Credit Citi 25% Transfer Bonus to Avianca LifeMiles",
+          "url": "https://www.doctorofcredit.com/tag/transfer-bonuses/",
+          "sourceType": "aggregator"
+        }
+      ]
+    },
+    {
+      "transferBonusId": "amex-membership-rewards-aeromexico-rewards-20-october-2026",
+      "sourceProgramId": "american-express-membership-rewards",
+      "destinationProgramId": "aeromexico-rewards",
+      "destinationProgramName": "Aeromexico Rewards",
+      "bonusPercent": 20,
+      "standardRatio": "1:1.6",
+      "effectiveRatio": "1:1.92",
+      "publicOrTargeted": "public",
+      "startDate": "2026-10-01",
+      "endDate": "2026-10-30",
+      "enrollmentRequired": false,
+      "note": "American Express Membership Rewards is offering a 20% transfer bonus to Aeromexico Rewards through October 30, 2026. The standard 1:1.6 ratio becomes 1:1.92 during the promotion.",
+      "lastVerifiedAt": "2026-10-13T19:00:00Z",
+      "sources": [
+        {
+          "name": "Frequent Miler Current Point Transfer Bonuses",
+          "url": "https://frequentmiler.com/current-point-transfer-bonuses/",
+          "sourceType": "aggregator"
+        },
+        {
+          "name": "Doctor of Credit Amex Transfer Bonus to AeroMexico",
+          "url": "https://www.doctorofcredit.com/tag/transfer-bonuses/",
+          "sourceType": "aggregator"
+        }
+      ]
+    },
+    {
+      "transferBonusId": "amex-membership-rewards-air-france-klm-flying-blue-25-october-2026",
+      "sourceProgramId": "american-express-membership-rewards",
+      "destinationProgramId": "air-france-klm-flying-blue",
+      "destinationProgramName": "Air France-KLM Flying Blue",
+      "bonusPercent": 25,
+      "standardRatio": "1:1",
+      "effectiveRatio": "1:1.25",
+      "publicOrTargeted": "public",
+      "startDate": "2026-10-01",
+      "endDate": "2026-10-31",
+      "enrollmentRequired": false,
+      "note": "American Express Membership Rewards is offering a 25% transfer bonus to Air France-KLM Flying Blue through October 31, 2026. The standard 1:1 ratio becomes 1:1.25 during the promotion.",
+      "lastVerifiedAt": "2026-10-13T19:00:00Z",
+      "sources": [
+        {
+          "name": "Frequent Miler Current Point Transfer Bonuses",
+          "url": "https://frequentmiler.com/current-point-transfer-bonuses/",
+          "sourceType": "aggregator"
+        },
+        {
+          "name": "Doctor of Credit Amex Transfer Bonus to Air France-KLM Flying Blue",
+          "url": "https://www.doctorofcredit.com/tag/transfer-bonuses/",
+          "sourceType": "aggregator"
+        }
+      ]
+    },
+    {
+      "transferBonusId": "capital-one-miles-british-airways-club-20-october-2026",
+      "sourceProgramId": "capital-one-miles",
+      "destinationProgramId": "british-airways-club",
+      "destinationProgramName": "British Airways Club",
+      "bonusPercent": 20,
+      "standardRatio": "1:1",
+      "effectiveRatio": "1:1.2",
+      "publicOrTargeted": "public",
+      "startDate": "2026-10-01",
+      "endDate": "2026-10-31",
+      "enrollmentRequired": false,
+      "note": "Capital One Miles is offering a 20% transfer bonus to British Airways Club through October 31, 2026. The standard 1:1 ratio becomes 1:1.2 during the promotion.",
+      "lastVerifiedAt": "2026-10-13T19:00:00Z",
+      "sources": [
+        {
+          "name": "Frequent Miler Current Point Transfer Bonuses",
+          "url": "https://frequentmiler.com/current-point-transfer-bonuses/",
+          "sourceType": "aggregator"
+        },
+        {
+          "name": "Capital One Miles Transfer Partnerships",
           "url": "https://www.capitalone.com/learn-grow/money-management/venture-miles-transfer-partnerships/",
           "sourceType": "issuer"
         }
