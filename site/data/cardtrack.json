@@ -1,7 +1,7 @@
 {
   "schemaVersion": 5,
   "compatibilityVersion": 2,
-  "generatedAt": "2026-09-22T18:56:29.798Z",
+  "generatedAt": "2026-10-13T18:56:55.349Z",
   "dataStatus": "partial",
   "updatedBy": "cardtrack-admin-publisher",
   "cards": [
@@ -243,7 +243,7 @@
       "annualFeeWaivedFirstYear": false,
       "status": "elevated",
       "expirationDate": null,
-      "lastVerifiedAt": "2026-09-22T18:46:00Z",
+      "lastVerifiedAt": "2026-10-13T18:50:00Z",
       "confidence": "high",
       "note": "Public American Express online application flow shows welcome offers up to 175,000 Membership Rewards points after $12,000 in purchases within the first 6 months of card membership.",
       "sources": [
@@ -265,7 +265,7 @@
       "annualFeeWaivedFirstYear": false,
       "status": "elevated",
       "expirationDate": null,
-      "lastVerifiedAt": "2026-09-22T18:46:00Z",
+      "lastVerifiedAt": "2026-10-13T18:50:00Z",
       "confidence": "high",
       "note": "Public American Express application flow features welcome offers up to 100,000 Membership Rewards points after spending $6,000 on eligible purchases in the first 6 months.",
       "sources": [
@@ -287,7 +287,7 @@
       "annualFeeWaivedFirstYear": false,
       "status": "elevated",
       "expirationDate": null,
-      "lastVerifiedAt": "2026-09-22T18:46:00Z",
+      "lastVerifiedAt": "2026-10-13T18:50:00Z",
       "confidence": "high",
       "note": "Public Chase offer provides 75,000 bonus points after spending $5,000 on purchases in the first 3 months from account opening.",
       "sources": [
@@ -309,7 +309,7 @@
       "annualFeeWaivedFirstYear": false,
       "status": "elevated",
       "expirationDate": null,
-      "lastVerifiedAt": "2026-09-22T18:46:00Z",
+      "lastVerifiedAt": "2026-10-13T18:50:00Z",
       "confidence": "high",
       "note": "Public Chase offer provides 100,000 bonus points after spending $6,000 on purchases in the first 3 months from account opening.",
       "sources": [
@@ -331,7 +331,7 @@
       "annualFeeWaivedFirstYear": false,
       "status": "standard",
       "expirationDate": null,
-      "lastVerifiedAt": "2026-09-22T18:46:00Z",
+      "lastVerifiedAt": "2026-10-13T18:50:00Z",
       "confidence": "high",
       "note": "Public Capital One standard offer gives 75,000 bonus miles once you spend $4,000 on purchases within the first 3 months from account opening.",
       "sources": [
@@ -353,7 +353,7 @@
       "annualFeeWaivedFirstYear": false,
       "status": "standard",
       "expirationDate": null,
-      "lastVerifiedAt": "2026-09-22T18:46:00Z",
+      "lastVerifiedAt": "2026-10-13T18:50:00Z",
       "confidence": "high",
       "note": "Public Capital One standard offer gives 75,000 bonus miles once you spend $4,000 on purchases within the first 3 months from account opening.",
       "sources": [
@@ -375,7 +375,7 @@
       "annualFeeWaivedFirstYear": false,
       "status": "standard",
       "expirationDate": null,
-      "lastVerifiedAt": "2026-09-22T18:46:00Z",
+      "lastVerifiedAt": "2026-10-13T18:50:00Z",
       "confidence": "high",
       "note": "Public Citi standard offer provides 60,000 ThankYou Points after spending $4,000 in purchases within the first 3 months of account opening.",
       "sources": [
@@ -402,7 +402,7 @@
       "annualFeeWaivedFirstYear": false,
       "status": "standard",
       "expirationDate": null,
-      "lastVerifiedAt": "2026-09-22T18:46:00Z",
+      "lastVerifiedAt": "2026-10-13T18:50:00Z",
       "confidence": "high",
       "note": "Public Chase offer gives 140,000 bonus points after spending $3,000 on purchases in the first 3 months from account opening.",
       "sources": [
@@ -424,7 +424,7 @@
       "annualFeeWaivedFirstYear": false,
       "status": "elevated",
       "expirationDate": null,
-      "lastVerifiedAt": "2026-09-22T18:46:00Z",
+      "lastVerifiedAt": "2026-10-13T18:50:00Z",
       "confidence": "high",
       "note": "Public Chase offer awards up to 60,000 points: 30,000 points after $3,000 spent in 3 months, plus up to 30,000 points via 2x points per $1 on up to $15,000 in purchases in first 6 months.",
       "sources": [
@@ -446,7 +446,7 @@
       "annualFeeWaivedFirstYear": false,
       "status": "elevated",
       "expirationDate": null,
-      "lastVerifiedAt": "2026-09-22T18:46:00Z",
+      "lastVerifiedAt": "2026-10-13T18:50:00Z",
       "confidence": "high",
       "note": "Public Chase offer provides 4 Free Night Awards valued up to 50,000 points each (up to 200,000 points total value) after spending $3,000 on eligible purchases in the first 3 months.",
       "sources": [
@@ -468,7 +468,7 @@
       "annualFeeWaivedFirstYear": false,
       "status": "elevated",
       "expirationDate": null,
-      "lastVerifiedAt": "2026-09-22T18:46:00Z",
+      "lastVerifiedAt": "2026-10-13T18:50:00Z",
       "confidence": "high",
       "note": "Public American Express offer awards up to 150,000 Marriott Bonvoy points: 100,000 points after $6,000 spent in first 6 months, and 50,000 points after an additional $2,000 spent within same 6 months.",
       "sources": [
@@ -490,7 +490,7 @@
       "annualFeeWaivedFirstYear": true,
       "status": "elevated",
       "expirationDate": null,
-      "lastVerifiedAt": "2026-09-22T18:46:00Z",
+      "lastVerifiedAt": "2026-10-13T18:50:00Z",
       "confidence": "high",
       "note": "Public American Express application offer features up to 80,000 bonus miles after spending $2,000 in the first 6 months. Annual fee is $0 introductory for the first year, then $150.",
       "sources": [
@@ -512,7 +512,7 @@
       "annualFeeWaivedFirstYear": true,
       "status": "elevated",
       "expirationDate": null,
-      "lastVerifiedAt": "2026-09-22T18:46:00Z",
+      "lastVerifiedAt": "2026-10-13T18:50:00Z",
       "confidence": "high",
       "note": "Public Chase offer awards up to 60,000 miles: 50,000 miles after $3,000 spent in first 3 months plus 10,000 miles after adding an authorized user in first 3 months. $0 intro fee first year, then $150.",
       "sources": [
@@ -534,7 +534,7 @@
       "annualFeeWaivedFirstYear": false,
       "status": "elevated",
       "expirationDate": null,
-      "lastVerifiedAt": "2026-09-22T18:46:00Z",
+      "lastVerifiedAt": "2026-10-13T18:50:00Z",
       "confidence": "high",
       "note": "Public Chase offer awards 60,000 Rapid Rewards points after spending $2,000 on purchases within the first 3 months from account opening.",
       "sources": [
@@ -556,7 +556,7 @@
       "annualFeeWaivedFirstYear": false,
       "status": "elevated",
       "expirationDate": null,
-      "lastVerifiedAt": "2026-09-22T18:46:00Z",
+      "lastVerifiedAt": "2026-10-13T18:50:00Z",
       "confidence": "high",
       "note": "Public Bank of America offer features 70,000 bonus miles plus companion fare after spending $2,500 on purchases within the first 90 days of account opening.",
       "sources": [
