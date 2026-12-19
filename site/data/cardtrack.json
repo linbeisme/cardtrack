@@ -1,7 +1,7 @@
 {
   "schemaVersion": 5,
   "compatibilityVersion": 2,
-  "generatedAt": "2026-12-14T04:52:42.718Z",
+  "generatedAt": "2026-12-19T01:25:04.974Z",
   "dataStatus": "partial",
   "updatedBy": "cardtrack-admin-publisher",
   "cards": [
@@ -5752,191 +5752,98 @@
   ],
   "transferBonuses": [
     {
-      "transferBonusId": "amex-membership-rewards-hilton-honors-30-october-2026",
+      "transferBonusId": "amex-membership-rewards-hilton-honors-30-december-2026",
       "sourceProgramId": "american-express-membership-rewards",
       "destinationProgramId": "hilton-honors",
       "destinationProgramName": "Hilton Honors",
       "bonusPercent": 30,
       "standardRatio": "1:2",
       "effectiveRatio": "1:2.6",
-      "publicOrTargeted": "public",
-      "startDate": "2026-09-01",
-      "endDate": "2026-10-14",
+      "publicOrTargeted": "targeted",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-31",
       "enrollmentRequired": false,
-      "note": "American Express Membership Rewards is offering a 30% transfer bonus to Hilton Honors through October 14, 2026. The standard 1:2 ratio becomes 1:2.6 during the promotion.",
-      "lastVerifiedAt": "2026-10-13T19:00:00Z",
+      "note": "1,000 Membership Rewards points yield 2,600 Hilton Honors points. Classified conservatively as targeted because universal availability is not confirmed; verify the offer in the account. No separate enrollment was reported.",
+      "lastVerifiedAt": "2026-12-19T01:23:06Z",
       "sources": [
         {
-          "name": "Frequent Miler Current Point Transfer Bonuses",
-          "url": "https://frequentmiler.com/current-point-transfer-bonuses/",
+          "name": "One Mile at a Time (December 14, 2026)",
+          "url": "https://onemileatatime.com/deals/amex-hilton-transfer-bonus/",
           "sourceType": "aggregator"
         },
         {
-          "name": "American Express Membership Rewards Transfer Partners",
-          "url": "https://global.americanexpress.com/rewards/transfer",
-          "sourceType": "issuer"
+          "name": "Doctor of Credit (December 14, 2026)",
+          "url": "https://www.doctorofcredit.com/american-express-transfer-bonus-30-to-hilton-honors-12-6-7/",
+          "sourceType": "aggregator"
+        },
+        {
+          "name": "The Points Guy current transfer bonuses (December 18, 2026)",
+          "url": "https://thepointsguy.com/loyalty-programs/current-transfer-bonuses",
+          "sourceType": "aggregator"
         }
       ]
     },
     {
-      "transferBonusId": "chase-sapphire-preferred-marriott-bonvoy-70-october-2026",
+      "transferBonusId": "chase-sapphire-preferred-virgin-atlantic-flying-club-40-november-2026",
       "sourceProgramId": "chase-ultimate-rewards-sapphire-preferred",
-      "destinationProgramId": "marriott-bonvoy",
-      "destinationProgramName": "Marriott Bonvoy",
-      "bonusPercent": 70,
+      "destinationProgramId": "virgin-atlantic-flying-club",
+      "destinationProgramName": "Virgin Atlantic Flying Club",
+      "bonusPercent": 40,
       "standardRatio": "1:1",
-      "effectiveRatio": "1:1.7",
+      "effectiveRatio": "1:1.4",
       "publicOrTargeted": "public",
-      "startDate": "2026-09-15",
-      "endDate": "2026-10-15",
+      "startDate": "2026-11-16",
+      "endDate": "2026-12-30",
       "enrollmentRequired": false,
-      "note": "Chase Ultimate Rewards is offering a 70% transfer bonus to Marriott Bonvoy through October 15, 2026. The standard 1:1 ratio becomes 1:1.7 during the promotion.",
-      "lastVerifiedAt": "2026-10-13T19:00:00Z",
+      "note": "1,000 Ultimate Rewards points yield 1,400 Flying Club points. The bonus is included in the transfer ratio and may be used repeatedly. Eligible accounts only; no separate enrollment reported.",
+      "lastVerifiedAt": "2026-12-19T01:23:06Z",
       "sources": [
         {
-          "name": "Frequent Miler Current Point Transfer Bonuses",
-          "url": "https://frequentmiler.com/current-point-transfer-bonuses/",
+          "name": "One Mile at a Time (November 17, 2026)",
+          "url": "https://onemileatatime.com/deals/chase-virgin-atlantic-transfer-bonus/",
           "sourceType": "aggregator"
         },
         {
-          "name": "Chase Ultimate Rewards Transfer Instructions and Partners",
-          "url": "https://www.chase.com/personal/credit-cards/education/basics/how-to-transfer-chase-ultimate-rewards-points",
-          "sourceType": "issuer"
+          "name": "Doctor of Credit (November 17, 2026)",
+          "url": "https://www.doctorofcredit.com/chase-ultimate-rewards-40-transfer-bonus-to-virgin-atlantic-11-4-4/",
+          "sourceType": "aggregator"
+        },
+        {
+          "name": "The Points Guy current transfer bonuses (December 18, 2026)",
+          "url": "https://thepointsguy.com/loyalty-programs/current-transfer-bonuses",
+          "sourceType": "aggregator"
         }
       ]
     },
     {
-      "transferBonusId": "chase-sapphire-reserve-marriott-bonvoy-70-october-2026",
+      "transferBonusId": "chase-sapphire-reserve-virgin-atlantic-flying-club-40-november-2026",
       "sourceProgramId": "chase-ultimate-rewards-sapphire-reserve",
-      "destinationProgramId": "marriott-bonvoy",
-      "destinationProgramName": "Marriott Bonvoy",
-      "bonusPercent": 70,
+      "destinationProgramId": "virgin-atlantic-flying-club",
+      "destinationProgramName": "Virgin Atlantic Flying Club",
+      "bonusPercent": 40,
       "standardRatio": "1:1",
-      "effectiveRatio": "1:1.7",
+      "effectiveRatio": "1:1.4",
       "publicOrTargeted": "public",
-      "startDate": "2026-09-15",
-      "endDate": "2026-10-15",
+      "startDate": "2026-11-16",
+      "endDate": "2026-12-30",
       "enrollmentRequired": false,
-      "note": "Chase Ultimate Rewards is offering a 70% transfer bonus to Marriott Bonvoy through October 15, 2026. The standard 1:1 ratio becomes 1:1.7 during the promotion.",
-      "lastVerifiedAt": "2026-10-13T19:00:00Z",
+      "note": "1,000 Ultimate Rewards points yield 1,400 Flying Club points. The bonus is included in the transfer ratio and may be used repeatedly. Eligible accounts only; no separate enrollment reported.",
+      "lastVerifiedAt": "2026-12-19T01:23:06Z",
       "sources": [
         {
-          "name": "Frequent Miler Current Point Transfer Bonuses",
-          "url": "https://frequentmiler.com/current-point-transfer-bonuses/",
+          "name": "One Mile at a Time (November 17, 2026)",
+          "url": "https://onemileatatime.com/deals/chase-virgin-atlantic-transfer-bonus/",
           "sourceType": "aggregator"
         },
         {
-          "name": "Chase Ultimate Rewards Transfer Instructions and Partners",
-          "url": "https://www.chase.com/personal/credit-cards/education/basics/how-to-transfer-chase-ultimate-rewards-points",
-          "sourceType": "issuer"
-        }
-      ]
-    },
-    {
-      "transferBonusId": "citi-thankyou-avianca-lifemiles-25-october-2026",
-      "sourceProgramId": "citi-thankyou-points",
-      "destinationProgramId": "avianca-lifemiles",
-      "destinationProgramName": "Avianca LifeMiles",
-      "bonusPercent": 25,
-      "standardRatio": "1:1",
-      "effectiveRatio": "1:1.25",
-      "publicOrTargeted": "public",
-      "startDate": "2026-09-20",
-      "endDate": "2026-10-24",
-      "enrollmentRequired": false,
-      "note": "Citi ThankYou Rewards is offering a 25% transfer bonus to Avianca LifeMiles through October 24, 2026. The standard 1:1 ratio becomes 1:1.25 during the promotion.",
-      "lastVerifiedAt": "2026-10-13T19:00:00Z",
-      "sources": [
-        {
-          "name": "Frequent Miler Current Point Transfer Bonuses",
-          "url": "https://frequentmiler.com/current-point-transfer-bonuses/",
+          "name": "Doctor of Credit (November 17, 2026)",
+          "url": "https://www.doctorofcredit.com/chase-ultimate-rewards-40-transfer-bonus-to-virgin-atlantic-11-4-4/",
           "sourceType": "aggregator"
         },
         {
-          "name": "Doctor of Credit Citi 25% Transfer Bonus to Avianca LifeMiles",
-          "url": "https://www.doctorofcredit.com/tag/transfer-bonuses/",
+          "name": "The Points Guy current transfer bonuses (December 18, 2026)",
+          "url": "https://thepointsguy.com/loyalty-programs/current-transfer-bonuses",
           "sourceType": "aggregator"
-        }
-      ]
-    },
-    {
-      "transferBonusId": "amex-membership-rewards-aeromexico-rewards-20-october-2026",
-      "sourceProgramId": "american-express-membership-rewards",
-      "destinationProgramId": "aeromexico-rewards",
-      "destinationProgramName": "Aeromexico Rewards",
-      "bonusPercent": 20,
-      "standardRatio": "1:1.6",
-      "effectiveRatio": "1:1.92",
-      "publicOrTargeted": "public",
-      "startDate": "2026-10-01",
-      "endDate": "2026-10-30",
-      "enrollmentRequired": false,
-      "note": "American Express Membership Rewards is offering a 20% transfer bonus to Aeromexico Rewards through October 30, 2026. The standard 1:1.6 ratio becomes 1:1.92 during the promotion.",
-      "lastVerifiedAt": "2026-10-13T19:00:00Z",
-      "sources": [
-        {
-          "name": "Frequent Miler Current Point Transfer Bonuses",
-          "url": "https://frequentmiler.com/current-point-transfer-bonuses/",
-          "sourceType": "aggregator"
-        },
-        {
-          "name": "Doctor of Credit Amex Transfer Bonus to AeroMexico",
-          "url": "https://www.doctorofcredit.com/tag/transfer-bonuses/",
-          "sourceType": "aggregator"
-        }
-      ]
-    },
-    {
-      "transferBonusId": "amex-membership-rewards-air-france-klm-flying-blue-25-october-2026",
-      "sourceProgramId": "american-express-membership-rewards",
-      "destinationProgramId": "air-france-klm-flying-blue",
-      "destinationProgramName": "Air France-KLM Flying Blue",
-      "bonusPercent": 25,
-      "standardRatio": "1:1",
-      "effectiveRatio": "1:1.25",
-      "publicOrTargeted": "public",
-      "startDate": "2026-10-01",
-      "endDate": "2026-10-31",
-      "enrollmentRequired": false,
-      "note": "American Express Membership Rewards is offering a 25% transfer bonus to Air France-KLM Flying Blue through October 31, 2026. The standard 1:1 ratio becomes 1:1.25 during the promotion.",
-      "lastVerifiedAt": "2026-10-13T19:00:00Z",
-      "sources": [
-        {
-          "name": "Frequent Miler Current Point Transfer Bonuses",
-          "url": "https://frequentmiler.com/current-point-transfer-bonuses/",
-          "sourceType": "aggregator"
-        },
-        {
-          "name": "Doctor of Credit Amex Transfer Bonus to Air France-KLM Flying Blue",
-          "url": "https://www.doctorofcredit.com/tag/transfer-bonuses/",
-          "sourceType": "aggregator"
-        }
-      ]
-    },
-    {
-      "transferBonusId": "capital-one-miles-british-airways-club-20-october-2026",
-      "sourceProgramId": "capital-one-miles",
-      "destinationProgramId": "british-airways-club",
-      "destinationProgramName": "British Airways Club",
-      "bonusPercent": 20,
-      "standardRatio": "1:1",
-      "effectiveRatio": "1:1.2",
-      "publicOrTargeted": "public",
-      "startDate": "2026-10-01",
-      "endDate": "2026-10-31",
-      "enrollmentRequired": false,
-      "note": "Capital One Miles is offering a 20% transfer bonus to British Airways Club through October 31, 2026. The standard 1:1 ratio becomes 1:1.2 during the promotion.",
-      "lastVerifiedAt": "2026-10-13T19:00:00Z",
-      "sources": [
-        {
-          "name": "Frequent Miler Current Point Transfer Bonuses",
-          "url": "https://frequentmiler.com/current-point-transfer-bonuses/",
-          "sourceType": "aggregator"
-        },
-        {
-          "name": "Capital One Miles Transfer Partnerships",
-          "url": "https://www.capitalone.com/learn-grow/money-management/venture-miles-transfer-partnerships/",
-          "sourceType": "issuer"
         }
       ]
     }
